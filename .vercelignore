@@ -1,0 +1,4 @@
+.codex-qa
+dist
+node_modules
+tsconfig.tsbuildinfo
